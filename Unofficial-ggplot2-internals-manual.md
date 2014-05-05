@@ -1,2 +1,4 @@
 This page should contain all the essential information that is not present in the official ggplot2 docs, but we use in plotly.
 
+http://directlabels.r-forge.r-project.org/extending-ggplot2.html discusses how to make a new Geom -- not directly related to plotly but may be useful at some point.
+
