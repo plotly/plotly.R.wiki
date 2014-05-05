@@ -3,7 +3,11 @@ I mostly just follow the defaults from emacs/ess -- I have the following line in
 ```
 (setq ess-default-style 'DEFAULT)
 ```
-Also please keep the lines to max 80 characters. 
+Also please keep the lines to max 80 characters, and write binary operators with spaces:
+```
+a + b
+a == b
+```
 
 # branching and github
 Timing is great -- Plotly as a team are coming up with the enforcement
