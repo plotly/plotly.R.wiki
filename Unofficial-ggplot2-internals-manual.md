@@ -2,3 +2,4 @@ This page should contain all the essential information that is not present in th
 
 http://directlabels.r-forge.r-project.org/extending-ggplot2.html discusses how to make a new Geom -- not directly related to plotly but may be useful at some point.
 
+https://github.com/tdhock/animint/blob/master/etc/ggplot2.org documents some ggplot2 functions used in animint.
