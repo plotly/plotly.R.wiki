@@ -1,4 +1,11 @@
+# coding style
+I mostly just follow the defaults from emacs/ess -- I have the following line in my .emacs file
+```
+(setq ess-default-style 'DEFAULT)
+```
+Also please keep the lines to max 80 characters. 
 
+# branching and github
 Timing is great -- Plotly as a team are coming up with the enforcement
 of good Git/GitHub practices :)  The idea is to follow the GitHub
 Flow: https://guides.github.com/introduction/flow/index.html
