@@ -3,3 +3,12 @@ This page should contain all the essential information that is not present in th
 http://directlabels.r-forge.r-project.org/extending-ggplot2.html discusses how to make a new Geom -- not directly related to plotly but may be useful at some point.
 
 https://github.com/tdhock/animint/blob/master/etc/ggplot2.org documents some ggplot2 functions used in animint.
+
+Positions can be obtained via https://github.com/hadley/ggplot2/blob/master/R/position-dodge.r#L34
+
+```r
+> geom_bar(position="dodge")$position$objname
+[1] "dodge"
+> geom_bar(position="stack")$position$objname
+[1] "stack"
+```
