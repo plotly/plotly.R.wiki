@@ -1,5 +1,7 @@
 # Contributing
 
+Summary: Branch from master, PR, code review, +1 in the comments, merge into master.
+
 The idea is to follow the GitHub
 Flow: https://guides.github.com/introduction/flow/index.html
 
