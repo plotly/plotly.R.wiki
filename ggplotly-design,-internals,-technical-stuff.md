@@ -1,6 +1,6 @@
 # converting the group aesthetic
 
-In ggplot2 the group aesthetic is used to designate separate lines, polygons, paths, ribbons (but not points) that all look the same. For example in the (canada cities viz)[http://rpubs.com/tdhock/hello-ggplotly] the borders are a geom_polygon with aes(group).
+In ggplot2 the group aesthetic is used to designate separate lines, polygons, paths, ribbons (but not points) that all look the same. For example in the [canada cities viz](http://rpubs.com/tdhock/hello-ggplotly) the borders are a geom_polygon with aes(group).
 ```r
 > borders(regions="canada", name="borders")
 mapping: x = long, y = lat, group = group 
