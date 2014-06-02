@@ -12,3 +12,5 @@ Positions can be obtained via https://github.com/hadley/ggplot2/blob/master/R/po
 > geom_bar(position="stack")$position$objname
 [1] "stack"
 ```
+
+The list structure of the built ggplot can be visualized on https://cpsievert.shinyapps.io/ggtree/
