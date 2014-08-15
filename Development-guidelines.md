@@ -18,13 +18,15 @@ $ git branch -d `<name>-<feature>`
 without forcing.  To force, use -D.
 
 
-# coding style
-I mostly just follow the defaults from emacs/ess -- I have the following line in my .emacs file
-```
-(setq ess-default-style 'DEFAULT)
-```
-Also please keep the lines to max 80 characters, and write binary operators with spaces:
+# Coding style
+
+Please follow [Google's R Style Guide](https://google-styleguide.googlecode.com/svn/trunk/Rguide.xml)
+as closely as possible, excluding section 2 "Identifiers".
+
+Notably, keep the lines to max 80 characters, and write binary operators with spaces:
 ```
 a + b
 a == b
 ```
+
+Emacs/ESS is for dinosaurs...
