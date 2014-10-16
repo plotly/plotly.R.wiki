@@ -29,4 +29,6 @@ a + b
 a == b
 ```
 
+Use double quotes `"`, not single quotes `'`.
+
 Emacs/ESS is for dinosaurs...
