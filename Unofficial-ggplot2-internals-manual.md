@@ -13,4 +13,6 @@ Positions can be obtained via https://github.com/hadley/ggplot2/blob/master/R/po
 [1] "stack"
 ```
 
+Interestingly, `position_dodge()` does not keep `x` values properly; at stage of conversion when `toBasic` is called, `data$x` and `prestats.data$x` contain NA's, which is what led to PR https://github.com/ropensci/plotly/pull/129
+
 The list structure of the built ggplot can be visualized on https://cpsievert.shinyapps.io/ggtree/
