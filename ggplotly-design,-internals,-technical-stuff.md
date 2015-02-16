@@ -18,8 +18,6 @@ A test for this functionality is https://github.com/ropensci/plotly/blob/master/
 ggplot2 legends are more sophisticated than plotly legends, so it is impossible to translate everything. In particular there may be several legends in ggplot2 (color, linetype, etc) but only 1 in plotly. Plotly takes the legend labels from the names of the traces.
 # themes
 theme stuff you are correct that there are many things not supported. It is more because I first wanted to focus on implementing data-driven elements like geoms. We would like the plotly version to look as similar as possible to the ggplot, and I encourage you to contribute if you notice any differences, but please be aware that there are some ggplot features again that plotly does not support. One example is minor gridlines.
-# things the plotly web site does not support
-Chris (did you meet him yet?) gave me a more extensive list of features that he thought plotly does not support, about a month ago https://github.com/tdhock/ggplotly/blob/master/README-old.org --- but now that I know plotly better, I think we could at least draw all of those actually.
 # ggplotly development function
 copy/paste the following code into your ~/.Rprofile
 ```r
