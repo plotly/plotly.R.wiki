@@ -35,5 +35,11 @@ ggplotly <- function(gg, p=Plotly){
   browseURL(resp$url)
   invisible(list(data=pargs, response=resp))
 }
+sendJSON <- function(pargs, p=Plotly){
+  stopifnot(is.list(pargs))
+  resp <- do.call(p$plotly, pargs)
+  browseURL(resp$url)
+  invisible(list(data=pargs, response=resp))
+}
 ```
 Ordinarily package users will do Plotly$ggplotly() to send their last ggplot to plotly, but for development I find that it is easier to try new code by first editing plotly/R/ggplotly.R, then doing source("plotly/R/ggplotly.R"), then ggplotly(g) with some ggplot g. Otherwise you have the additional step of re-making the Plotly <- plotly(...) object every time you edit the code.
