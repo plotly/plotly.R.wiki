@@ -12,7 +12,7 @@ It is important that this is translated as 1 trace with NAs (not a separate trac
 - it is much more efficient (the plotly web site is slow when there are many traces to render).
 - each trace gets its own legend entry and it doesn't make sense to have separate legend entries for each one of the lakes/islands/etc.
 
-A test for this functionality is https://github.com/ropensci/plotly/blob/master/inst/tests/test-ggplot-polygons.R#L85
+A test for this functionality is [here](https://github.com/ropensci/plotly/blob/1d75115f71908261e7e8d30de244f42fbcfa4840/tests/testthat/test-ggplot-polygons.R#L101)
 
 # legends
 ggplot2 legends are more sophisticated than plotly legends, so it is impossible to translate everything. In particular there may be several legends in ggplot2 (color, linetype, etc) but only 1 in plotly. Plotly takes the legend labels from the names of the traces.
