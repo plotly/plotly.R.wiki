@@ -7,3 +7,4 @@ This is a list of features that ggplot2 provides that Plotly doesn't have full (
 | irregularly spaced axes ticks | regular spaced ticks | NA |
 | subplot titles | annotations | NA |
 | legend titles | annotations | NA |
+| unevenly spaced tick marks | NA | NA |
