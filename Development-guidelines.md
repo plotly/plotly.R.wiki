@@ -19,7 +19,7 @@ The bottom line: [Get in the GitHub flow](https://guides.github.com/introduction
 
 - Write tests
 
-  We have two forms of tests:
+  We have several forms of tests:
   1. Run-of-the-mill handmade  tests of modular functionality with `testthat`. These are automatically run by Travis.
 
   2. Image and JSON tests
@@ -27,6 +27,8 @@ The bottom line: [Get in the GitHub flow](https://guides.github.com/introduction
   These tests run manually with the `save_outputs` function in the 
   [run_tests_with_outputs.R](https://github.com/ropensci/plotly/blob/add-r-cookbook-tests/run_tests_with_outputs.R)
   file. [Here is an example tests file.](https://github.com/ropensci/plotly/blob/add-r-cookbook-tests/tests/cookbook-test-suite/axes.R#L4)
+
+  3. A [visual test table](http://ropensci.github.io/plotly-test-table/) is automatically built for every push by Travis. Add a link to the relevant test table(s) in each PR, and check the images to avoid false negatives (tests that pass, but contain obvious visual problems). If some entries of the test table are missing, [you can restart the build](https://github.com/ropensci/plotly/pull/173#issuecomment-77234621).
   
   `save_outputs` takes a ggplot object `gg` and a name of the test and saves the 
   ggplot2 image, the plotly image, the plotly JSON, and the URL of the plotly graph in
