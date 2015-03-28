@@ -14,4 +14,4 @@ This is a list of features that ggplot2 provides that Plotly doesn't have full (
 | gaps, or missing y data ![](http://ropensci.github.io/plotly-test-table/data/ggplot2/ticks-limits-gap.png) | don't plot the box ![](http://ropensci.github.io/plotly-test-table/data/5c98619896b226be4252bfa8757f2ddb5676f29f/ticks-limits-gap.png) | NA |
 | hexagonal binning | rectangular binning | NA |
 | density plots | histograms or line charts with computed values | NA |
-
+| pointrange | error bars | NA |
