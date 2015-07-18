@@ -15,3 +15,4 @@ This is a list of features that ggplot2 provides that Plotly doesn't have full (
 | hexagonal binning | rectangular binning | NA |
 | density plots | histograms or line charts with computed values | NA |
 | pointrange | error bars | NA |
+| custom annotations | NA |
