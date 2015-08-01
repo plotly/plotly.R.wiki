@@ -22,7 +22,7 @@ The bottom line: [Get in the GitHub flow](https://guides.github.com/introduction
 
 ## Make PRs.
   
-  Before you [create a pull request](https://help.github.com/articles/creating-a-pull-request/) with your contribution, please write a test to verify that it works, and make sure `devtools::check()` runs locally without error. Every time you push to GitHub, [TravisCI](https://travis-ci.org/) will automagically run tests and create a [visual test table](http://ropensci.github.io/plotly-test-table/). 
+  Before you [create a pull request](https://help.github.com/articles/creating-a-pull-request/) with your contribution, please write a test to verify that it works. Every time you push to GitHub, [TravisCI](https://travis-ci.org/) will automagically run tests and create a summary of visual differences.
 
 After creating the pull request, wait until a :+1: before merging. Once the branch is merged, you can delete it locally:
 
