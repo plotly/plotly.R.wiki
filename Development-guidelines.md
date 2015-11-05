@@ -22,9 +22,23 @@ The bottom line: [Get in the GitHub flow](https://guides.github.com/introduction
 
 ## Make PRs.
   
-  Before you [create a pull request](https://help.github.com/articles/creating-a-pull-request/) with your contribution, please write a test to verify that it works. Every time you push to GitHub, [TravisCI](https://travis-ci.org/) will automagically run tests and create a summary of visual differences.
+  Before you [create a pull request](https://help.github.com/articles/creating-a-pull-request/) with your contribution, it's a good idea to verify that tests pass on your machine. To run tests, first make sure your working directory is under __plotly__'s R package source.
 
-After creating the pull request, wait until a :+1: before merging. Once the branch is merged, you can delete it locally:
+```r
+getwd()
+#> [1] "/path/to/plotly"
+```
 
-  $ git branch -d `<name>-<feature>`
-  without forcing.  To force, use -D.
+Then do:
+
+```r
+# the pull request number is arbitrary when running locally
+Sys.setenv('TRAVIS_PULL_REQUEST' = '1')
+Sys.setenv('TRAVIS_COMMIT' = substr(system('git rev-parse HEAD', intern = T), 1, 7))
+devtools::load_all(); source('tests/testthat.R', chdir = TRUE)
+```
+
+
+This will roughly simulate what [TravisCI](https://travis-ci.org/) will run when you create a pull request.
+
+After creating the pull request, wait for a :+1: before merging.
