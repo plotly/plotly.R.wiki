@@ -39,6 +39,11 @@ devtools::load_all(); source('tests/testthat.R', chdir = TRUE)
 ```
 
 
-This will roughly simulate what [TravisCI](https://travis-ci.org/) will run when you create a pull request.
+This will roughly simulate what [TravisCI](https://travis-ci.org/) will run when you create a pull request. You can also build a plotly/ggplot2 comparison table by doing:
+
+```r
+Sys.setenv('PLOTLY_TEST' = 'TRUE')
+devtools::load_all(); source('tests/testthat.R', chdir = TRUE)
+```
 
 After creating the pull request, wait for a :+1: before merging.
