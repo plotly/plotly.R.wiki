@@ -2,4 +2,5 @@ This is a list of features that ggplot2 provides that Plotly doesn't have full (
 
 |ggplot2 feature|plotly workaround|plotly timeline|
 |---------------|-----------------|---------------|
+| multiple legends ![](http://ropensci.github.io/plotly-test-table/data/ggplot2/size-global-scaling.png) | legends are merged into one legend | NA | 
 | borders around legend symbols | NA | NA | 
